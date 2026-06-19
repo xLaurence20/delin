@@ -13,7 +13,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
   final _emailController = TextEditingController();
   final _passwordController = TextEditingController();
   String _selectedRole = 'Operator';
-  bool _loading = false;
+  bool _loading = false;  
   bool _obscurePassword = true;
 
   final List<String> _roles = ['Manager', 'Operator', 'Technician'];
