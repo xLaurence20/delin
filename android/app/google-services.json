@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "261319827443",
+    "project_id": "cmss-81d9e",
+    "storage_bucket": "cmss-81d9e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:261319827443:android:6556fe9f5a655ee9f23c86",
+        "android_client_info": {
+          "package_name": "com.company.delincms"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAnRJKGeWSLMYAZS6e_RPmzR-P8xq1m-nQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:261319827443:android:3da03db5dde08cb1f23c86",
+        "android_client_info": {
+          "package_name": "com.example.construction"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAnRJKGeWSLMYAZS6e_RPmzR-P8xq1m-nQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:261319827443:android:e58d295a733b0a01f23c86",
+        "android_client_info": {
+          "package_name": "com.example.delin_cms"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAnRJKGeWSLMYAZS6e_RPmzR-P8xq1m-nQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
